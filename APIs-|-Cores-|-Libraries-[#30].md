@@ -4,7 +4,7 @@
 | **[Asmodeus Core](https://www.curseforge.com/minecraft/mc-mods/asmodeuscore)** | **Galaxy Space** | 0.0.8 |
 | **[BdLib](https://www.curseforge.com/minecraft/mc-mods/bdlib)** | **AE2 Stuff** | 1.14.3.12 |
 | **[Chameleon](https://www.curseforge.com/minecraft/mc-mods/chameleon)** | **Storage Drawers, Storage Drawers Extras** | 4.1.3 |
-| **[Charset Lib](https://www.curseforge.com/minecraft/mc-mods/charset-lib)** | **Charset Immersion, SimpleLogic Gates, SimpleLogic Wires** | 0.5.5.7 |
+| **[Charset Lib](https://www.curseforge.com/minecraft/mc-mods/charset-lib)** | **Charset Immersion, Charset Tweaks, SimpleLogic Gates, SimpleLogic Wires** | 0.5.5.7 |
 | **[CodeChicken Lib 1.8+](https://www.curseforge.com/minecraft/mc-mods/codechicken-lib-1-8)** | **Avaritia 1.1x, Ender Storage 1.8+, Thermal Dynamics, Thermal Expansion** | 3.2.2.353 |
 | **[CoFH Core](https://www.curseforge.com/minecraft/mc-mods/cofh-core)** | **Thermal Foundation** | 4.6.3.27 |
 | **[CoFH World](https://www.curseforge.com/minecraft/mc-mods/cofh-world)** | **Thermal Foundation** | 1.3.1.7 |
