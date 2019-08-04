@@ -7,18 +7,22 @@
 | **[Applied Energistics 2](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2)** | rv6-stable-6 |
 | **[Avaritia 1.1x](https://www.curseforge.com/minecraft/mc-mods/avaritia-1-10)** | 3.3.0.33 |
 | **[BetterFps](https://www.curseforge.com/minecraft/mc-mods/betterfps)** | 1.4.8 |
-| **[Better Advancements](https://www.curseforge.com/minecraft/mc-mods/better-advancements) | 0.1.0.77 |
+| **[Better Advancements](https://www.curseforge.com/minecraft/mc-mods/better-advancements)** | 0.1.0.77 |
 | **[BiblioCraft](https://www.curseforge.com/minecraft/mc-mods/bibliocraft)** | 2.4.5 |
 | **[Biomes O' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty)** | 7.0.1.2439 |
 | **[Block Drops](https://www.curseforge.com/minecraft/mc-mods/block-drops-jei-addon)** | 1.4.0 |
 | **[Blockcraftery](https://www.curseforge.com/minecraft/mc-mods/blockcraftery)** | 1.3.1 |
+| **[Bloodmoon](https://www.curseforge.com/minecraft/mc-mods/bloodmoon)** | 1.5.3 |
 | **[Bone Appetit](https://www.curseforge.com/minecraft/mc-mods/bone-appetit)** | 1.0.0.4 |
 | **[Charset Immersion](https://www.curseforge.com/minecraft/mc-mods/charset-immersion)** | 0.5.5.7 |
+| **[Charset Tweaks](https://www.curseforge.com/minecraft/mc-mods/charset-tweaks)** | 0.5.6.2 |
 | **[Chisel](https://www.curseforge.com/minecraft/mc-mods/chisel)** | 0.2.1.35 |
 | **[Chisels & Bits](https://www.curseforge.com/minecraft/mc-mods/chisels-bits)** | 14.33 |
 | **[ComplexLogic](https://www.curseforge.com/minecraft/mc-mods/complexlogic)** | 1.4.2 |
 | **[Contruct's Armory](https://www.curseforge.com/minecraft/mc-mods/constructs-armory)** | 1.2.4 |
 | **[CraftTweaker2](https://www.curseforge.com/minecraft/mc-mods/crafttweaker)** | 4.1.19 |
+| **[Custom Main Menu](https://www.curseforge.com/minecraft/mc-mods/custom-main-menu)** | 2.0.9 |
+| **[Default Options](https://www.curseforge.com/minecraft/mc-mods/default-options)** | 9.2.8 |
 | **[Ender IO AE2 Conduits](https://www.curseforge.com/minecraft/mc-mods/ender-io-ae2-conduits)** | 5.0.46 |
 | **[Ender IO Base](https://www.curseforge.com/minecraft/mc-mods/ender-io-base)** | 5.0.46 |
 | **[Ender IO Conduits](https://www.curseforge.com/minecraft/mc-mods/ender-io-conduits)** | 5.0.46 |
@@ -53,6 +57,7 @@
 | **[Just Enough HarvestCraft](https://www.curseforge.com/minecraft/mc-mods/just-enough-harvestcraft)** | 1.6.4 |
 | **[Just Enough Items](https://www.curseforge.com/minecraft/mc-mods/jei)** | 4.15.0.283 |
 | **[Just Enough Pattern Banners](https://www.curseforge.com/minecraft/mc-mods/just-enough-pattern-banners)** | 1.2.1 |
+| **[Just Enough Reactors](https://www.curseforge.com/minecraft/mc-mods/just-enough-reactors)** | 1.1.3.61 |
 | **[Just Enough Resources](https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer)** | 0.9.2.60 |
 | **[Just Enough Throwing In Fluids](https://www.curseforge.com/minecraft/mc-mods/jetif)** | 1.5.0 |
 | **[Metamorph](https://www.curseforge.com/minecraft/mc-mods/metamorph)** | 1.1.8 |
@@ -67,6 +72,7 @@
 | **[Pam's HarvestCraft](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft)** | 1.12.2zd |
 | **[ProjectE](https://www.curseforge.com/minecraft/mc-mods/projecte)** | 1.4.1 |
 | **[RandomPatches](https://www.curseforge.com/minecraft/mc-mods/randompatches)** | 1.16.3.1 |
+| **[Resource Loader](https://www.curseforge.com/minecraft/mc-mods/resource-loader)** | 1.5.3 |
 | **[RFTools](https://www.curseforge.com/minecraft/mc-mods/rftools)** | 7.71 |
 | **[SimpleLogic Gates](https://www.curseforge.com/minecraft/mc-mods/simplelogic-gates)** | 0.5.5.7 |
 | **[SimpleLogic Wires](https://www.curseforge.com/minecraft/mc-mods/simplelogic-wires)** | 0.5.5.7 |
