@@ -7,6 +7,7 @@
 | **[Applied Energistics 2](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2)** | rv6-stable-6 |
 | **[Avaritia 1.1x](https://www.curseforge.com/minecraft/mc-mods/avaritia-1-10)** | 3.3.0.33 |
 | **[BetterFps](https://www.curseforge.com/minecraft/mc-mods/betterfps)** | 1.4.8 |
+| **[Better Advancements](https://www.curseforge.com/minecraft/mc-mods/better-advancements) | 0.1.0.77 |
 | **[BiblioCraft](https://www.curseforge.com/minecraft/mc-mods/bibliocraft)** | 2.4.5 |
 | **[Biomes O' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty)** | 7.0.1.2439 |
 | **[Block Drops](https://www.curseforge.com/minecraft/mc-mods/block-drops-jei-addon)** | 1.4.0 |
