@@ -5,6 +5,7 @@
 | **[Aether Continuation](https://www.curseforge.com/minecraft/mc-mods/aether-addon)** | 1.2.3 |
 | **[AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin)** | 1.0.9 |
 | **[Applied Energistics 2](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2)** | rv6-stable-7 |
+| **[Auto Dropper](https://media.forgecdn.net/files/2651/554/AutoDropper-1.12.2-2.0.1.jar)** | 2.0.1 |
 | **[Avaritia 1.1x](https://www.curseforge.com/minecraft/mc-mods/avaritia-1-10)** | 3.3.0.33 |
 | **[BetterFps](https://www.curseforge.com/minecraft/mc-mods/betterfps)** | 1.4.8 |
 | **[Better Advancements](https://www.curseforge.com/minecraft/mc-mods/better-advancements)** | 0.1.0.77 |
