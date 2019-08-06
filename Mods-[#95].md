@@ -22,6 +22,7 @@
 | **[ComplexLogic](https://www.curseforge.com/minecraft/mc-mods/complexlogic)** | 1.4.3 |
 | **[Contruct's Armory](https://www.curseforge.com/minecraft/mc-mods/constructs-armory)** | 1.2.4 |
 | **[CraftTweaker2](https://www.curseforge.com/minecraft/mc-mods/crafttweaker)** | 4.1.19 |
+| **[Custom Backgrounds](https://www.curseforge.com/minecraft/mc-mods/custom-backgrounds)** | 1.1.1 |
 | **[Custom Main Menu](https://www.curseforge.com/minecraft/mc-mods/custom-main-menu)** | 2.0.9 |
 | **[Default Options](https://www.curseforge.com/minecraft/mc-mods/default-options)** | 9.2.8 |
 | **[Ender IO AE2 Conduits](https://www.curseforge.com/minecraft/mc-mods/ender-io-ae2-conduits)** | 5.0.49 |
