@@ -45,7 +45,7 @@
 | **[FTP Utilities](https://www.curseforge.com/minecraft/mc-mods/ftb-utilities)** | 5.4.0.100 |
 | **[Galacticraft Core](https://micdoodle8.com/mods/galacticraft)** | 4.0.2.2224 |
 | **[Galacticraft Planets](https://micdoodle8.com/mods/galacticraft)** | 4.0.2.224 |
-| **[Galaxy Space](https://www.curseforge.com/minecraft/mc-mods/galaxy-space-addon-for-galacticraft)** | 2.0.9 |
+| **[Galaxy Space](https://www.curseforge.com/minecraft/mc-mods/galaxy-space-addon-for-galacticraft)** | 2.0.10 |
 | **[Hwyla](https://www.curseforge.com/minecraft/mc-mods/hwyla)** | 1.8.26-B41 |
 | **[Industrial Foregoing](https://www.curseforge.com/minecraft/mc-mods/industrial-foregoing)** | 1.12.12-236 |
 | **[InfiniteFluids](https://www.curseforge.com/minecraft/mc-mods/infinitefluids)** | 1.2.0 |
