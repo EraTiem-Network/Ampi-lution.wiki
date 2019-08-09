@@ -1,7 +1,7 @@
 | Name & Link | Required by | Version |
 | :---------------- | :---------------- | :--------- |
 | **[AE2 Wireless Terminal Library](https://www.curseforge.com/minecraft/mc-mods/ae2wtlib)** | **Wireless Crafting Terminal** | 1.0.30 |
-| **[Asmodeus Core](https://www.curseforge.com/minecraft/mc-mods/asmodeuscore)** | **Galaxy Space** | 0.0.8 |
+| **[Asmodeus Core](https://www.curseforge.com/minecraft/mc-mods/asmodeuscore)** | **Galaxy Space** | 0.0.10 |
 | **[BdLib](https://www.curseforge.com/minecraft/mc-mods/bdlib)** | **AE2 Stuff** | 1.14.3.12 |
 | **[Chameleon](https://www.curseforge.com/minecraft/mc-mods/chameleon)** | **Storage Drawers, Storage Drawers Extras** | 4.1.3 |
 | **[Charset Lib](https://www.curseforge.com/minecraft/mc-mods/charset-lib)** | **Charset Immersion, Charset Tweaks, SimpleLogic Gates, SimpleLogic Wires** | 0.5.6.3 |
@@ -26,7 +26,7 @@
 | **[Redstone Flux](https://www.curseforge.com/minecraft/mc-mods/redstone-flux)** | **CoFH Core, Simply Jetpacks 2** | 2.1.0.6 |
 | **[Shadowfacts' Forgelin](https://www.curseforge.com/minecraft/mc-mods/shadowfacts-forgelin)** | **Tesla Core Lib** | 1.8.3 |
 | **[Sonar Core](https://www.curseforge.com/minecraft/mc-mods/sonar-core)** | **Flux Networks** | 5.0.19 |
-| **[SteveKunG's Lib](https://www.curseforge.com/minecraft/mc-mods/stevekungs-lib)** | **More Planets** | 1.1.2 |
+| **[SteveKunG's Lib](https://www.curseforge.com/minecraft/mc-mods/stevekungs-lib)** | **More Planets** | 1.1.3 |
 | **[Tesla Core Lib](https://www.curseforge.com/minecraft/mc-mods/tesla-core-lib)** | **Industrial Foregoing** | 1.0.15.13 |
 | **[WanionLib](https://www.curseforge.com/minecraft/mc-mods/wanionlib)** | **UniDict** | 2.2 |
 | **[ZeroCore](https://www.curseforge.com/minecraft/mc-mods/zerocore)** | **Extreme Reactors** | 0.1.2.8 |
