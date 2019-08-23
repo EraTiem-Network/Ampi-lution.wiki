@@ -46,7 +46,6 @@
 | **[Galacticraft Core](https://micdoodle8.com/mods/galacticraft)** | 4.0.2.2224 |
 | **[Galacticraft Planets](https://micdoodle8.com/mods/galacticraft)** | 4.0.2.224 |
 | **[Galaxy Space](https://www.curseforge.com/minecraft/mc-mods/galaxy-space-addon-for-galacticraft)** | 2.0.10 |
-| **[Hwyla](https://www.curseforge.com/minecraft/mc-mods/hwyla)** | 1.8.26-B41 |
 | **[Industrial Foregoing](https://www.curseforge.com/minecraft/mc-mods/industrial-foregoing)** | 1.12.12-236 |
 | **[InfiniteFluids](https://www.curseforge.com/minecraft/mc-mods/infinitefluids)** | 1.2.0 |
 | **[InstandUnify](https://www.curseforge.com/minecraft/mc-mods/instantunify)** | 1.1.2 |
@@ -69,6 +68,7 @@
 | **[More Plates](https://www.curseforge.com/minecraft/mc-mods/moreplates)** | 5.5.2 |
 | **[Morpheus](https://www.curseforge.com/minecraft/mc-mods/morpheus/)** | 3.5.106 |
 | **[MrCrayfish's Furniture Mod](https://www.curseforge.com/minecraft/mc-mods/mrcrayfish-furniture-mod)** | 6.3.1 |
+| **[The One Probe](https://www.curseforge.com/minecraft/mc-mods/the-one-probe)** | 1.4.28 |
 | **[OpenBlocks](https://www.curseforge.com/minecraft/mc-mods/openblocks)** | 1.8.1 |
 | **[Planet Progression](https://www.curseforge.com/minecraft/mc-mods/planet-progression)** | 0.3.7 |
 | **[Pam's HarvestCraft](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft)** | 1.12.2ze |
@@ -90,8 +90,8 @@
 | **[Tinkers' Construct](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct)** | 2.12.0.157 |
 | **[Tinker's JEI](https://www.curseforge.com/minecraft/mc-mods/tinkers-jei)** | 1.2 |
 | **[Tinkers' Tool Leveling](https://www.curseforge.com/minecraft/mc-mods/tinkers-tool-leveling)** | 1.1.0 |
+| **[TOP Addons](https://www.curseforge.com/minecraft/mc-mods/top-addons)** | 1.11.0 |
 | **[UniDict](https://www.curseforge.com/minecraft/mc-mods/unidict)** | 2.9.2 |
-| **[Wawla - What Are We Looking At](https://www.curseforge.com/minecraft/mc-mods/wawla-what-are-we-looking-at)** | 2.5.273 |
 | **[Wireless Crafting Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-crafting-terminal)** | 3.12.93 |
 | **[Xaero's Minimap (Fair-play Edition)](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap-fair-play-edition)** | 1.17.4 |
 | **[XenCraft](https://www.curseforge.com/minecraft/mc-mods/xencraft)** | 1.0.0.4 |
