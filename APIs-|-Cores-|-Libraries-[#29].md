@@ -28,5 +28,4 @@
 | **[Sonar Core](https://www.curseforge.com/minecraft/mc-mods/sonar-core)** | **Flux Networks** | 5.0.19 |
 | **[SteveKunG's Lib](https://www.curseforge.com/minecraft/mc-mods/stevekungs-lib)** | **More Planets** | 1.1.3 |
 | **[Tesla Core Lib](https://www.curseforge.com/minecraft/mc-mods/tesla-core-lib)** | **Industrial Foregoing** | 1.0.15.13 |
-| **[WanionLib](https://www.curseforge.com/minecraft/mc-mods/wanionlib)** | **UniDict** | 2.2 |
 | **[ZeroCore](https://www.curseforge.com/minecraft/mc-mods/zerocore)** | **Extreme Reactors** | 0.1.2.8 |
