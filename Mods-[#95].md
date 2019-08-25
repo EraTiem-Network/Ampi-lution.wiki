@@ -39,12 +39,14 @@
 | **[Extreme Reactors](https://www.curseforge.com/minecraft/mc-mods/extreme-reactors)** | 0.4.5.67 |
 | **[Fancy Lamps](https://www.curseforge.com/minecraft/mc-mods/fancy-lamps)** | 1.1.0 |
 | **[Fast Leaf Decay](https://minecraft.curseforge.com/projects/fast-leaf-decay)** | 14 |
+| **[Featured Servers](https://www.curseforge.com/minecraft/mc-mods/featured-servers)** | 1.0.6 |
 | **[Flux Networks](https://www.curseforge.com/minecraft/mc-mods/flux-networks)** | 3.0.19 |
 | **[Forestry](https://www.curseforge.com/minecraft/mc-mods/forestry)** | 5.8.2.392 |
 | **[FTB Quests](https://www.curseforge.com/minecraft/mc-mods/ftb-quests)** | 1.7.2.189 |
 | **[FTP Utilities](https://www.curseforge.com/minecraft/mc-mods/ftb-utilities)** | 5.4.0.100 |
 | **[Galacticraft Core](https://micdoodle8.com/mods/galacticraft)** | 4.0.2.2224 |
 | **[Galacticraft Planets](https://micdoodle8.com/mods/galacticraft)** | 4.0.2.224 |
+| **[Galacticraft Tweaker](https://www.curseforge.com/minecraft/mc-mods/galacticrafttweaker)** | 1.0.3 |
 | **[Galaxy Space](https://www.curseforge.com/minecraft/mc-mods/galaxy-space-addon-for-galacticraft)** | 2.0.10 |
 | **[Industrial Foregoing](https://www.curseforge.com/minecraft/mc-mods/industrial-foregoing)** | 1.12.12-236 |
 | **[InfiniteFluids](https://www.curseforge.com/minecraft/mc-mods/infinitefluids)** | 1.2.0 |
