@@ -48,7 +48,6 @@
 | **[Galaxy Space](https://www.curseforge.com/minecraft/mc-mods/galaxy-space-addon-for-galacticraft)** | 2.0.10 |
 | **[Industrial Foregoing](https://www.curseforge.com/minecraft/mc-mods/industrial-foregoing)** | 1.12.12-236 |
 | **[InfiniteFluids](https://www.curseforge.com/minecraft/mc-mods/infinitefluids)** | 1.2.0 |
-| **[InstandUnify](https://www.curseforge.com/minecraft/mc-mods/instantunify)** | 1.1.2 |
 | **[Integration Foregoing](https://www.curseforge.com/minecraft/mc-mods/integration-foregoing)** | 1.9 |
 | **[Inventory Tweaks](https://www.curseforge.com/minecraft/mc-mods/inventory-tweaks)** | 1.63 |
 | **[Iron Chests](https://www.curseforge.com/minecraft/mc-mods/iron-chests)** | 7.0.72.847 |
@@ -91,7 +90,6 @@
 | **[Tinker's JEI](https://www.curseforge.com/minecraft/mc-mods/tinkers-jei)** | 1.2 |
 | **[Tinkers' Tool Leveling](https://www.curseforge.com/minecraft/mc-mods/tinkers-tool-leveling)** | 1.1.0 |
 | **[TOP Addons](https://www.curseforge.com/minecraft/mc-mods/top-addons)** | 1.11.0 |
-| **[UniDict](https://www.curseforge.com/minecraft/mc-mods/unidict)** | 2.9.2 |
 | **[Wireless Crafting Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-crafting-terminal)** | 3.12.93 |
 | **[Xaero's Minimap (Fair-play Edition)](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap-fair-play-edition)** | 1.17.4 |
 | **[XenCraft](https://www.curseforge.com/minecraft/mc-mods/xencraft)** | 1.0.0.4 |
