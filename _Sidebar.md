@@ -2,6 +2,6 @@
 
 **[Mod Wikis](Mod-Wikis)**
 
-**[Mods](Mods-[%2395]) [#95]**
+**[Mods](Mods) [#95]**
 
-**[APIs | Cores | Libraries](APIs-|-Cores-|-Libraries-[%2329]) [#29]**
+**[APIs | Cores | Libraries](APIs-|-Cores-|-Libraries) [#29]**
