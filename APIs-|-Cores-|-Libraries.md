@@ -8,7 +8,7 @@
 | **[CodeChicken Lib 1.8+](https://www.curseforge.com/minecraft/mc-mods/codechicken-lib-1-8)** | **Avaritia 1.1x, Ender Storage 1.8+, Thermal Dynamics, Thermal Expansion** | 3.2.2.353 |
 | **[CoFH Core](https://www.curseforge.com/minecraft/mc-mods/cofh-core)** | **Thermal Foundation** | 4.6.3.27 |
 | **[CoFH World](https://www.curseforge.com/minecraft/mc-mods/cofh-world)** | **Thermal Foundation** | 1.3.1.7 |
-| **[ConnectedTexturesMod](https://www.curseforge.com/minecraft/mc-mods/ctm)** | **Chisel, The Twilight Forest** | 0.3.3.22 |
+| **[ConnectedTexturesMod](https://www.curseforge.com/minecraft/mc-mods/ctm)** | **Chisel** | 0.3.3.22 |
 | **[EnderCore](https://www.curseforge.com/minecraft/mc-mods/endercore)** | **Ender IO, Ender Zoo** | 0.5.65 |
 | **[FTB Library](https://www.curseforge.com/minecraft/mc-mods/ftblib)** | **FTB Utilities, FTB Quests** | 5.4.3.130 |
 | **[Item Filters](https://www.curseforge.com/minecraft/mc-mods/item-filters)** | **FTB Quests** | 1.0.3.12 |
