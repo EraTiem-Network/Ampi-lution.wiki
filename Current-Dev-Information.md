@@ -49,7 +49,6 @@
 | **[EqualDragons](https://www.curseforge.com/minecraft/mc-mods/equaldragons)**                                            | 1.1          | ✗           |
 | **[Extra Utilities 2](https://www.curseforge.com/minecraft/mc-mods/extra-utilities)**                                    | 1.9.9        | ✗           |
 | **[ExtraPlanets](https://www.curseforge.com/minecraft/mc-mods/extraplanets)**                                            | 0.6.3        | ✗           |
-| **[Extreme Reactors](https://www.curseforge.com/minecraft/mc-mods/extreme-reactors)**                                    | 0.4.5.67     | ✗           |
 | **[Fancy Block Particles](https://www.curseforge.com/minecraft/mc-mods/fancy-block-particles)**                          | 2.4.1        | ✓           |
 | **[Fancy Lamps](https://www.curseforge.com/minecraft/mc-mods/fancy-lamps)**                                              | 1.2.1        | ✗           |
 | **[Fast Leaf Decay](https://minecraft.curseforge.com/projects/fast-leaf-decay)**                                         | 14           | ✗           |
@@ -159,4 +158,3 @@
 | **[Sonar Core](https://www.curseforge.com/minecraft/mc-mods/sonar-core)**                      | **Flux Networks**                                                                                                               | 5.0.19     | ✗           |
 | **[SteveKunG's Lib](https://www.curseforge.com/minecraft/mc-mods/stevekungs-lib)**             | **More Planets**                                                                                                                | 1.1.5      | ✗           |
 | **[Tesla Core Lib](https://www.curseforge.com/minecraft/mc-mods/tesla-core-lib)**              | **Industrial Foregoing**                                                                                                        | 1.0.17.25  | ✗           |
-| **[ZeroCore](https://www.curseforge.com/minecraft/mc-mods/zerocore)**                          | **Extreme Reactors**                                                                                                            | 0.1.2.8    | ✗           |
