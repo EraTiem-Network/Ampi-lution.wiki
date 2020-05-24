@@ -83,7 +83,6 @@
 | **[Just Enough HarvestCraft](https://www.curseforge.com/minecraft/mc-mods/just-enough-harvestcraft)**                    | 1.7.0        | ✓           |
 | **[Just Enough Items](https://www.curseforge.com/minecraft/mc-mods/jei)**                                                | 4.15.0.291   | ✗           |
 | **[Just Enough Pattern Banners](https://www.curseforge.com/minecraft/mc-mods/just-enough-pattern-banners)**              | 1.2.1        | ✗           |
-| **[Just Enough Reactors](https://www.curseforge.com/minecraft/mc-mods/just-enough-reactors)**                            | 1.1.3.61     | ✓           |
 | **[Just Enough Resources](https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer)**                      | 0.9.2.60     | ✓           |
 | **[Just Enough Throwing In Fluids](https://www.curseforge.com/minecraft/mc-mods/jetif)**                                 | 1.5.2        | ✓           |
 | **[Main Menu Scale](https://www.curseforge.com/minecraft/mc-mods/main-menu-scale)**                                      | 1.3.2        | ✓           |
