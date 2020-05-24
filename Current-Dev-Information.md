@@ -30,8 +30,10 @@
 | **[Chunk Animator](https://www.curseforge.com/minecraft/mc-mods/chunk-animator)**                                        | 1.2          | ✓           |
 | **[Clumps](https://www.curseforge.com/minecraft/mc-mods/clumps)**                                                        | 3.1.2        | ✗           |
 | **[ComplexLogic](https://www.curseforge.com/minecraft/mc-mods/complexlogic)**                                            | 1.4.3        | ✗           |
+| **[Controlling](https://www.curseforge.com/minecraft/mc-mods/controlling)**                                              | 3.0.9        | ✓           |
 | **[Contruct's Armory](https://www.curseforge.com/minecraft/mc-mods/constructs-armory)**                                  | 1.2.5.4      | ✗           |
 | **[CraftTweaker2](https://www.curseforge.com/minecraft/mc-mods/crafttweaker)**                                           | 4.1.20       | ✗           |
+| **[Cursor Mod](https://www.curseforge.com/minecraft/mc-mods/cursor-mod)**                                                | 1.2.2        | ✓           |
 | **[Custom Main Menu](https://www.curseforge.com/minecraft/mc-mods/custom-main-menu)**                                    | 2.0.9.1      | ✓           |
 | **[Default Options](https://www.curseforge.com/minecraft/mc-mods/default-options)**                                      | 9.2.8        | ✓           |
 | **[Diet Hoppers](https://www.curseforge.com/minecraft/mc-mods/diet-hoppers)**                                            | 1.1          | ✗           |
@@ -57,6 +59,7 @@
 | **[Fence Jumper](https://www.curseforge.com/minecraft/mc-mods/fence-jumper)**                                            | 1.0.5        | ✗           |
 | **[Flux Networks](https://www.curseforge.com/minecraft/mc-mods/flux-networks)**                                          | 4.0.14       | ✗           |
 | **[Forestry](https://www.curseforge.com/minecraft/mc-mods/forestry)**                                                    | 5.8.2.422    | ✗           |
+| **[FPS Reducer](https://www.curseforge.com/minecraft/mc-mods/fps-reducer)**                                              | 1.15         | ✓           |
 | **[FTB Quests](https://www.curseforge.com/minecraft/mc-mods/ftb-quests)**                                                | 1.8.0.237    | ✗           |
 | **[FTP Utilities](https://www.curseforge.com/minecraft/mc-mods/ftb-utilities)**                                          | 5.4.0.124    | ✗           |
 | **[Galacticraft Core](https://micdoodle8.com/mods/galacticraft)**                                                        | 4.0.2.244    | ✗           |
@@ -68,6 +71,7 @@
 | **[Integration Foregoing](https://www.curseforge.com/minecraft/mc-mods/integration-foregoing)**                          | 1.9          | ✗           |
 | **[Inventory Tweaks](https://www.curseforge.com/minecraft/mc-mods/inventory-tweaks)**                                    | 1.63         | ✗           |
 | **[Iron Chests](https://www.curseforge.com/minecraft/mc-mods/iron-chests)**                                              | 7.0.72.847   | ✗           |
+| **[ItemPhysic Full](https://www.curseforge.com/minecraft/mc-mods/itemphysic)**                                           | 1.4.34       | ✗           |
 | **[Just Enough Calculation](https://www.curseforge.com/minecraft/mc-mods/just-enough-calculation)**                      | 3.2.3        | ✗           |
 | **[Just Enough Energistics](https://www.curseforge.com/minecraft/mc-mods/just-enough-energistics-jee)**                  | 1.0.8        | ✓           |
 | **[Just Enough HarvestCraft](https://www.curseforge.com/minecraft/mc-mods/just-enough-harvestcraft)**                    | 1.7.0        | ✓           |
@@ -88,13 +92,16 @@
 | **[OpenBlocks](https://www.curseforge.com/minecraft/mc-mods/openblocks)**                                                | 1.8.1        | ✗           |
 | **[Pam's HarvestCraft](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft)**                                 | 1.12.2zg     | ✗           |
 | **[Phosphor(Forge)](https://www.curseforge.com/minecraft/mc-mods/phosphor-forge)**                                       | 0.2.6        | ✗           |
+| **[Pick Up Notifier](https://www.curseforge.com/minecraft/mc-mods/pick-up-notifier)**                                    | 1.1.4        | ✓           |
 | **[Planet Progression](https://www.curseforge.com/minecraft/mc-mods/planet-progression)**                                | 0.4.2        | ✗           |
 | **[ProjectE](https://www.curseforge.com/minecraft/mc-mods/projecte)**                                                    | 1.4.1        | ✗           |
 | **[Propotional Destruction Particles](https://www.curseforge.com/minecraft/mc-mods/proportional-destruction-particles)** | 1.2.4        | ✓           |
+| **[Quark](https://www.curseforge.com/minecraft/mc-mods/quark)**                                                          | r1.6-179     | ✗           |
 | **[RandomPatches](https://www.curseforge.com/minecraft/mc-mods/randompatches)**                                          | 1.21.0.1     | ✗           |
 | **[ReAuth](https://www.curseforge.com/minecraft/mc-mods/reauth)**                                                        | 3.6.0        | ✓           |
 | **[Resource Loader](https://www.curseforge.com/minecraft/mc-mods/resource-loader)**                                      | 1.5.3        | ✓           |
 | **[RFTools](https://www.curseforge.com/minecraft/mc-mods/rftools)**                                                      | 7.73         | ✗           |
+| **[Shulker Tooltip](https://www.curseforge.com/minecraft/mc-mods/shulker-tooltip)**                                      | 1.9.2        | ✓           |
 | **[SimpleLogic Gates](https://www.curseforge.com/minecraft/mc-mods/simplelogic-gates)**                                  | 0.5.6.1      | ✗           |
 | **[SimpleLogic Wires](https://www.curseforge.com/minecraft/mc-mods/simplelogic-wires)**                                  | 0.5.6.3      | ✗           |
 | **[Simple Portals](https://www.curseforge.com/minecraft/mc-mods/simpleportals)**                                         | 1.5.1.1      | ✗           |
@@ -120,6 +127,7 @@
 | Name & Link                                                                                    | Required by                                                                                                                     | Version    | Client-Only |
 | :--------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------ | :--------- | :---------- |
 | **[AE2 Wireless Terminal Library](https://www.curseforge.com/minecraft/mc-mods/ae2wtlib)**     | **AE2 Wireless Crafting Terminal, AE2 Wireless Fluid Terminal, AE2 Wireless Interface Terminal, AE2 Wireless Pattern Terminal** | 1.0.34     | ✗           |
+| **[AutoRegLib](https://www.curseforge.com/minecraft/mc-mods/autoreglib)**                      | **Quark**                                                                                                                       | 1.3-32     | ✗           |
 | **[Asmodeus Core](https://www.curseforge.com/minecraft/mc-mods/asmodeuscore)**                 | **Galaxy Space**                                                                                                                | 0.0.13     | ✗           |
 | **[BdLib](https://www.curseforge.com/minecraft/mc-mods/bdlib)**                                | **AE2 Stuff**                                                                                                                   | 1.14.3.12  | ✗           |
 | **[Chameleon](https://www.curseforge.com/minecraft/mc-mods/chameleon)**                        | **Storage Drawers, Storage Drawers Extras**                                                                                     | 4.1.3      | ✗           |
@@ -128,6 +136,7 @@
 | **[CoFH Core](https://www.curseforge.com/minecraft/mc-mods/cofh-core)**                        | **Thermal Foundation**                                                                                                          | 4.6.6.1    | ✗           |
 | **[CoFH World](https://www.curseforge.com/minecraft/mc-mods/cofh-world)**                      | **Thermal Foundation**                                                                                                          | 1.4.0.1    | ✗           |
 | **[ConnectedTexturesMod](https://www.curseforge.com/minecraft/mc-mods/ctm)**                   | **Chisel**                                                                                                                      | 1.0.2.31   | ✗           |
+| **[CreativeCore](https://www.curseforge.com/minecraft/mc-mods/creativecore)**                  | **ItemPhysic Full**                                                                                                             | 1.10.14    | ✗           |
 | **[EnderCore](https://www.curseforge.com/minecraft/mc-mods/endercore)**                        | **Ender IO, Ender Zoo**                                                                                                         | 0.5.75     | ✗           |
 | **[FTB Library](https://www.curseforge.com/minecraft/mc-mods/ftblib)**                         | **FTB Utilities, FTB Quests**                                                                                                   | 5.4.7.0    | ✗           |
 | **[GunpowderLib](https://www.curseforge.com/minecraft/mc-mods/gunpowderlib)**                  | **Integration Foregoing**                                                                                                       | 1.0        | ✗           |
