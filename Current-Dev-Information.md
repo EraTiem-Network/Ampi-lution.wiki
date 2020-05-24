@@ -6,7 +6,7 @@
 | **[AE2 Wireless Crafting Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-crafting-terminal)**            | 3.12.97      | ✗           |
 | **[AE2 Wireless Fluid Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-fluid-terminal)**                  | 1.0.4        | ✗           |
 | **[AE2 Wireless Interface Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-interface-terminal)**          | 1.0.2        | ✗           |
-| **{AE2 Wireless Pattern Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-pattern-terminal)**              | 1.0.3        | ✗           |
+| **[AE2 Wireless Pattern Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-pattern-terminal)**              | 1.0.3        | ✗           |
 | **[AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin)**                                                  | 1.0.9        | ✗           |
 | **[Applied Energistics 2](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2)**                          | rv6-stable-7 | ✗           |
 | **[Asie's FPS Enhancer (FoamFix)](https://www.curseforge.com/minecraft/mc-mods/foamfix-optimization-mod)**               | 0.10.10      | ✗           |
