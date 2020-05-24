@@ -1,4 +1,4 @@
-## Mods
+## Mods [#116]
 
 | Name & Link                                                                                                              | Version      | Client-Only |
 | :----------------------------------------------------------------------------------------------------------------------- | :----------- | :---------- |
@@ -121,7 +121,7 @@
 | **[Xaero's Minimap (Fair-play Edition)](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap-fair-play-edition)** | 20.5.2       | ✗           |
 | **[XenCraft](https://www.curseforge.com/minecraft/mc-mods/xencraft)**                                                    | 1.0.0.4      | ✗           |
 
-## APIs | Cores | Libraries
+## APIs | Cores | Libraries [#33]
 
 | Name & Link                                                                                    | Required by                                                                                                                     | Version    | Client-Only |
 | :--------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------ | :--------- | :---------- |
