@@ -102,6 +102,7 @@
 | **[ProjectE](https://www.curseforge.com/minecraft/mc-mods/projecte)**                                                    | 1.4.1        | ✗           |
 | **[Propotional Destruction Particles](https://www.curseforge.com/minecraft/mc-mods/proportional-destruction-particles)** | 1.2.4        | ✓           |
 | **[Quark](https://www.curseforge.com/minecraft/mc-mods/quark)**                                                          | r1.6-179     | ✗           |
+| **[Quark Oddities](https://www.curseforge.com/minecraft/mc-mods/quark-oddities)**                                        | 1.12.2       | ✗           |
 | **[RandomPatches](https://www.curseforge.com/minecraft/mc-mods/randompatches)**                                          | 1.21.0.1     | ✗           |
 | **[ReAuth](https://www.curseforge.com/minecraft/mc-mods/reauth)**                                                        | 3.6.0        | ✓           |
 | **[Resource Loader](https://www.curseforge.com/minecraft/mc-mods/resource-loader)**                                      | 1.5.3        | ✓           |
