@@ -102,7 +102,6 @@
 | **[Phosphor(Forge)](https://www.curseforge.com/minecraft/mc-mods/phosphor-forge)**                                       | 0.2.6        | ✗           |
 | **[Pick Up Notifier](https://www.curseforge.com/minecraft/mc-mods/pick-up-notifier)**                                    | 1.1.4        | ✓           |
 | **[Planet Progression](https://www.curseforge.com/minecraft/mc-mods/planet-progression)**                                | 0.4.2        | ✗           |
-| **[ProjectE](https://www.curseforge.com/minecraft/mc-mods/projecte)**                                                    | 1.4.1        | ✗           |
 | **[Propotional Destruction Particles](https://www.curseforge.com/minecraft/mc-mods/proportional-destruction-particles)** | 1.2.4        | ✓           |
 | **[Quark](https://www.curseforge.com/minecraft/mc-mods/quark)**                                                          | r1.6-179     | ✗           |
 | **[Quark Oddities](https://www.curseforge.com/minecraft/mc-mods/quark-oddities)**                                        | 1.12.2       | ✗           |
@@ -129,7 +128,6 @@
 | **[TOP Addons](https://www.curseforge.com/minecraft/mc-mods/top-addons)**                                                | 1.13.0       | ✗           |
 | **[VanillaFix](https://www.curseforge.com/minecraft/mc-mods/vanillafix)**                                                | 1.0.10-99    | ✗           |
 | **[Xaero's Minimap (Fair-play Edition)](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap-fair-play-edition)** | 20.5.2       | ✗           |
-| **[XenCraft](https://www.curseforge.com/minecraft/mc-mods/xencraft)**                                                    | 1.0.0.4      | ✗           |
 
 ---
 
