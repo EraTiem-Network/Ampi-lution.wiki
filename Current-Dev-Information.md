@@ -171,4 +171,4 @@
 | **[SteveKunG's Lib](https://www.curseforge.com/minecraft/mc-mods/stevekungs-lib)**             | **More Planets**                                                                                                                | 1.1.5      | ✗           |
 | **[Tesla Core Lib](https://www.curseforge.com/minecraft/mc-mods/tesla-core-lib)**              | **Industrial Foregoing**                                                                                                        | 1.0.17.25  | ✗           |
 | **[Wanion Lib](https://www.curseforge.com/minecraft/mc-mods/wanionlib)**                       | **Eternal Singularity**                                                                                                         | 2.4        | ✗           |
-| **[WrapUp](https://www.curseforge.com/minecraft/mc-mods/wrapup)**                              | **JAOPCA**
+| **[WrapUp](https://www.curseforge.com/minecraft/mc-mods/wrapup)**                              | **JAOPCA**                                                                                                                      | 1.1.3      | ✗           |
