@@ -53,6 +53,7 @@
 | **[Ender IO Zoo](https://www.curseforge.com/minecraft/mc-mods/ender-io-zoo)**                                            | 5.1.55       | ✗           |
 | **[Ender Storage 1.8+](https://www.curseforge.com/minecraft/mc-mods/ender-storage-1-8)**                                 | 2.4.6.137    | ✗           |
 | **[Ender Tweaker](https://www.curseforge.com/minecraft/mc-mods/endertweaker)**                                           | 1.2.0        | ✗           |
+| **[Eternal Singularity](https://www.curseforge.com/minecraft/mc-mods/eternal-singularity)**                              | 1.0.7        | ✗           |
 | **[EqualDragons](https://www.curseforge.com/minecraft/mc-mods/equaldragons)**                                            | 1.1          | ✗           |
 | **[Extra Utilities 2](https://www.curseforge.com/minecraft/mc-mods/extra-utilities)**                                    | 1.9.9        | ✗           |
 | **[ExtraPlanets](https://www.curseforge.com/minecraft/mc-mods/extraplanets)**                                            | 0.6.3        | ✗           |
@@ -78,6 +79,8 @@
 | **[Inventory Tweaks](https://www.curseforge.com/minecraft/mc-mods/inventory-tweaks)**                                    | 1.63         | ✗           |
 | **[Iron Chests](https://www.curseforge.com/minecraft/mc-mods/iron-chests)**                                              | 7.0.72.847   | ✗           |
 | **[ItemPhysic Full](https://www.curseforge.com/minecraft/mc-mods/itemphysic)**                                           | 1.4.34       | ✗           |
+| **[JAOPCA](https://www.curseforge.com/minecraft/mc-mods/jaopca)**                                                        | 2.2.8.103    | ✗           |
+| **[JAOPCA Singularities](https://www.curseforge.com/minecraft/mc-mods/jaopcasingularities)**                             | 2.2.0.9      | ✗           |
 | **[Just Enough Calculation](https://www.curseforge.com/minecraft/mc-mods/just-enough-calculation)**                      | 3.2.3        | ✗           |
 | **[Just Enough Energistics](https://www.curseforge.com/minecraft/mc-mods/just-enough-energistics-jee)**                  | 1.0.8        | ✓           |
 | **[Just Enough HarvestCraft](https://www.curseforge.com/minecraft/mc-mods/just-enough-harvestcraft)**                    | 1.7.0        | ✓           |
@@ -167,3 +170,5 @@
 | **[Sonar Core](https://www.curseforge.com/minecraft/mc-mods/sonar-core)**                      | **Flux Networks**                                                                                                               | 5.0.19     | ✗           |
 | **[SteveKunG's Lib](https://www.curseforge.com/minecraft/mc-mods/stevekungs-lib)**             | **More Planets**                                                                                                                | 1.1.5      | ✗           |
 | **[Tesla Core Lib](https://www.curseforge.com/minecraft/mc-mods/tesla-core-lib)**              | **Industrial Foregoing**                                                                                                        | 1.0.17.25  | ✗           |
+| **[Wanion Lib](https://www.curseforge.com/minecraft/mc-mods/wanionlib)**                       | **Eternal Singularity**                                                                                                         | 2.4        | ✗           |
+| **[WrapUp](https://www.curseforge.com/minecraft/mc-mods/wrapup)**                              | **JAOPCA**
