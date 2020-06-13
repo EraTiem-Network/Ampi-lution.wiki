@@ -5,7 +5,7 @@
 
 ---
 
-### Mods [#116]
+### Mods [#120]
 
 | Name & Link                                                                                                              | Version      | Client-Only |
 | :----------------------------------------------------------------------------------------------------------------------- | :----------- | :---------- |
@@ -132,7 +132,7 @@
 
 ---
 
-### APIs | Cores | Libraries [#33]
+### APIs | Cores | Libraries [#35]
 
 | Name & Link                                                                                    | Required by                                                                                                                     | Version    | Client-Only |
 | :--------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------ | :--------- | :---------- |
@@ -169,5 +169,5 @@
 | **[Sonar Core](https://www.curseforge.com/minecraft/mc-mods/sonar-core)**                      | **Flux Networks**                                                                                                               | 5.0.19     | ✗           |
 | **[SteveKunG's Lib](https://www.curseforge.com/minecraft/mc-mods/stevekungs-lib)**             | **More Planets**                                                                                                                | 1.1.5      | ✗           |
 | **[Tesla Core Lib](https://www.curseforge.com/minecraft/mc-mods/tesla-core-lib)**              | **Industrial Foregoing**                                                                                                        | 1.0.17.25  | ✗           |
-| **[Wanion Lib](https://www.curseforge.com/minecraft/mc-mods/wanionlib)**                       | **Avaritiaddons, Eternal Singularity**                                                                                                         | 2.4        | ✗           |
+| **[Wanion Lib](https://www.curseforge.com/minecraft/mc-mods/wanionlib)**                       | **Avaritiaddons, Eternal Singularity**                                                                                          | 2.4        | ✗           |
 | **[WrapUp](https://www.curseforge.com/minecraft/mc-mods/wrapup)**                              | **JAOPCA**                                                                                                                      | 1.1.3      | ✗           |
