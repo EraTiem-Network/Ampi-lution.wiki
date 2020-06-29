@@ -14,7 +14,7 @@
 | **[AE2 Wireless Fluid Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-fluid-terminal)**                  | 1.0.4        | ✗           |
 | **[AE2 Wireless Interface Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-interface-terminal)**          | 1.0.2        | ✗           |
 | **[AE2 Wireless Pattern Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-pattern-terminal)**              | 1.0.3        | ✗           |
-| **[AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin)**                                                  | 1.0.9        | ✗           |
+| **[AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin)**                                                  | 1.0.14        | ✗           |
 | **[Applied Energistics 2](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2)**                          | rv6-stable-7 | ✗           |
 | **[Asie's FPS Enhancer (FoamFix)](https://www.curseforge.com/minecraft/mc-mods/foamfix-optimization-mod)**               | 0.10.10      | ✗           |
 | **[Auto Dropper](https://www.curseforge.com/minecraft/mc-mods/auto-dropper)**                                            | 2.0.1        | ✗           |
@@ -33,7 +33,7 @@
 | **[Bone Appetit](https://www.curseforge.com/minecraft/mc-mods/bone-appetit)**                                            | 1.0.0.4      | ✗           |
 | **[Charset Immersion](https://www.curseforge.com/minecraft/mc-mods/charset-immersion)**                                  | 0.5.6.0      | ✗           |
 | **[Charset Tweaks](https://www.curseforge.com/minecraft/mc-mods/charset-tweaks)**                                        | 0.5.6.2      | ✗           |
-| **[Chisel](https://www.curseforge.com/minecraft/mc-mods/chisel)**                                                        | 1.0.1.45     | ✗           |
+| **[Chisel](https://www.curseforge.com/minecraft/mc-mods/chisel)**                                                        | 1.0.2.45     | ✗           |
 | **[Chisels & Bits](https://www.curseforge.com/minecraft/mc-mods/chisels-bits)**                                          | 14.33        | ✗           |
 | **[Chunk Animator](https://www.curseforge.com/minecraft/mc-mods/chunk-animator)**                                        | 1.2          | ✓           |
 | **[Clumps](https://www.curseforge.com/minecraft/mc-mods/clumps)**                                                        | 3.1.2        | ✗           |
