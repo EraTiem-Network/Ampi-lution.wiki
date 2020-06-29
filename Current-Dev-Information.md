@@ -70,8 +70,8 @@
 | **[FPS Reducer](https://www.curseforge.com/minecraft/mc-mods/fps-reducer)**                                              | 1.15         | ✓           |
 | **[FTB Quests](https://www.curseforge.com/minecraft/mc-mods/ftb-quests)**                                                | 1.8.0.237    | ✗           |
 | **[FTP Utilities](https://www.curseforge.com/minecraft/mc-mods/ftb-utilities)**                                          | 5.4.0.124    | ✗           |
-| **[Galacticraft Core](https://micdoodle8.com/mods/galacticraft)**                                                        | 4.0.2.244    | ✗           |
-| **[Galacticraft Planets](https://micdoodle8.com/mods/galacticraft)**                                                     | 4.0.2.244    | ✗           |
+| **[Galacticraft Core](https://micdoodle8.com/mods/galacticraft)**                                                        | 4.0.2.280    | ✗           |
+| **[Galacticraft Planets](https://micdoodle8.com/mods/galacticraft)**                                                     | 4.0.2.280    | ✗           |
 | **[Galacticraft Tweaker](https://www.curseforge.com/minecraft/mc-mods/galacticrafttweaker)**                             | 1.0.3        | ✗           |
 | **[Galaxy Space](https://www.curseforge.com/minecraft/mc-mods/galaxy-space-addon-for-galacticraft)**                     | 2.0.12       | ✗           |
 | **[Industrial Foregoing](https://www.curseforge.com/minecraft/mc-mods/industrial-foregoing)**                            | 1.12.13-237  | ✗           |
