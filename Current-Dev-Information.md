@@ -1,7 +1,7 @@
 ### General
 - Minecraft: 1.12.2
 - Forge: v14.23.5.2855
-- RAM: 4GB tested
+- RAM: 3 GB tested
 
 ---
 
