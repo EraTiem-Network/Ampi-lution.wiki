@@ -8,16 +8,16 @@
 ### Mods [#120]
 
 #### Client & Server [#94]
-| Name & Link                                                                                                              | Version      |
-| :----------------------------------------------------------------------------------------------------------------------- | :----------- |
-| **[AE2 Stuff](https://www.curseforge.com/minecraft/mc-mods/ae2-stuff)**                                                  | 0.7.0.4      |
-| **[AE2 Wireless Crafting Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-crafting-terminal)**            | 3.12.97      |
-| **[AE2 Wireless Fluid Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-fluid-terminal)**                  | 1.0.4        |
-| **[AE2 Wireless Interface Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-interface-terminal)**          | 1.0.2        |
-| **[AE2 Wireless Pattern Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-pattern-terminal)**              | 1.0.3        |
-| **[AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin)**                                                  | 1.0.14       |
-| **[Applied Energistics 2](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2)**                          | rv6-stable-7 |
-| **[Auto Dropper](https://www.curseforge.com/minecraft/mc-mods/auto-dropper)**                                            | 2.0.1        |
+| Name & Link                                                                                                              | Version      | EOL |
+| :----------------------------------------------------------------------------------------------------------------------- | :----------- | :-: |
+| **[AE2 Stuff](https://www.curseforge.com/minecraft/mc-mods/ae2-stuff)**                                                  | 0.7.0.4      | ✔️ |
+| **[AE2 Wireless Crafting Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-crafting-terminal)**            | 3.12.97      | ✔️ |
+| **[AE2 Wireless Fluid Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-fluid-terminal)**                  | 1.0.4        | ✔️ |
+| **[AE2 Wireless Interface Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-interface-terminal)**          | 1.0.2        | ✔️ |
+| **[AE2 Wireless Pattern Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-pattern-terminal)**              | 1.0.3        | ✔️ |
+| **[AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin)**                                                  | 1.0.14       | ✔️ |
+| **[Applied Energistics 2](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2)**                          | rv6-stable-7 | ✔️ |
+| **[Auto Dropper](https://www.curseforge.com/minecraft/mc-mods/auto-dropper)**                                            | 2.0.1        | ✔️ |
 | **[Avaritia 1.1x](https://www.curseforge.com/minecraft/mc-mods/avaritia-1-10)**                                          | 3.3.0.37     |
 | **[Avaritiaddons](https://www.curseforge.com/minecraft/mc-mods/avaritiaddons)**                                          | 1.2          |
 | **[Better Foilage](https://www.curseforge.com/minecraft/mc-mods/better-foliage)**                                        | 2.3.1        |
