@@ -95,7 +95,7 @@
 | **[Solar Flux Reborn](https://www.curseforge.com/minecraft/mc-mods/solar-flux-reborn)**                                  | 12.4.11      | ✔️       |
 | **[Storage Drawers](https://www.curseforge.com/minecraft/mc-mods/storage-drawers)**                                      | 5.4.2        | ✔️       |
 | **[Storage Drawers Extras](https://www.curseforge.com/minecraft/mc-mods/storage-drawers-extras)**                        | 3.1.0        | ❌       |
-| **[Thermal Dynamics](https://www.curseforge.com/minecraft/mc-mods/thermal-dynamics)**                                    | 2.5.6.1      | ❌       |
+| **[Thermal Dynamics](https://www.curseforge.com/minecraft/mc-mods/thermal-dynamics)**                                    | 2.5.6.1      | ❌       | *Update!*
 | **[Thermal Expansion](https://www.curseforge.com/minecraft/mc-mods/thermal-expansion)**                                  | 5.5.7.1      | ✔️       |
 | **[Thermal Foundation](https://www.curseforge.com/minecraft/mc-mods/thermal-foundation)**                                | 2.6.7.1      | ✔️       |
 | **[Tinkers' Construct](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct)**                                 | 2.13.0.183   | ✔️       |
