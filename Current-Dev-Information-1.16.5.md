@@ -27,7 +27,7 @@
 | **[Blockcraftery](https://www.curseforge.com/minecraft/mc-mods/blockcraftery)**                                          | 1.3.1        | ❌       | FramedBlocks
 | **[Bloodmoon](https://www.curseforge.com/minecraft/mc-mods/bloodmoon)**                                                  | 1.5.3        | ❌       | Enhanced Celestials - Blood, Blue, & Harvest (Super) Moons
 | **[Bone Appetit](https://www.curseforge.com/minecraft/mc-mods/bone-appetit)**                                            | 1.0.0.4      | ❌       |
-| **[Charset Immersion](https://www.curseforge.com/minecraft/mc-mods/charset-immersion)**                                  | 0.5.6.0      | ❌       | Project Red
+| **[Charset Immersion](https://www.curseforge.com/minecraft/mc-mods/charset-immersion)**                                  | 0.5.6.0      | ❌       |
 | **[Charset Tweaks](https://www.curseforge.com/minecraft/mc-mods/charset-tweaks)**                                        | 0.5.6.2      | ❌       |
 | **[Chisel](https://www.curseforge.com/minecraft/mc-mods/chisel)**                                                        | 1.0.2.45     | ✔️       |
 | **[Chisels & Bits](https://www.curseforge.com/minecraft/mc-mods/chisels-bits)**                                          | 14.33        | ✔️       |
@@ -89,8 +89,8 @@
 | **[Quark Oddities](https://www.curseforge.com/minecraft/mc-mods/quark-oddities)**                                        | 1.12.2       | ✔️       |
 | **[RandomPatches](https://www.curseforge.com/minecraft/mc-mods/randompatches)**                                          | 1.22.1.10    | ✔️       |
 | **[RFTools](https://www.curseforge.com/minecraft/mc-mods/rftools)**                                                      | 7.73         | ❌       | RFToolsBase + Add-Ons
-| **[SimpleLogic Gates](https://www.curseforge.com/minecraft/mc-mods/simplelogic-gates)**                                  | 0.5.6.1      | ❌       |
-| **[SimpleLogic Wires](https://www.curseforge.com/minecraft/mc-mods/simplelogic-wires)**                                  | 0.5.6.3      | ❌       |
+| **[SimpleLogic Gates](https://www.curseforge.com/minecraft/mc-mods/simplelogic-gates)**                                  | 0.5.6.1      | ❌       | Project Red
+| **[SimpleLogic Wires](https://www.curseforge.com/minecraft/mc-mods/simplelogic-wires)**                                  | 0.5.6.3      | ❌       | Project Red
 | **[Simply Jetpacks 2](https://www.curseforge.com/minecraft/mc-mods/simply-jetpacks-2)**                                  | 2.2.14.67    | ✔️       |
 | **[Solar Flux Reborn](https://www.curseforge.com/minecraft/mc-mods/solar-flux-reborn)**                                  | 12.4.11      | ✔️       |
 | **[Storage Drawers](https://www.curseforge.com/minecraft/mc-mods/storage-drawers)**                                      | 5.4.2        | ✔️       |
