@@ -27,12 +27,12 @@
 | **[Blockcraftery](https://www.curseforge.com/minecraft/mc-mods/blockcraftery)**                                          | 1.3.1        | ❌       | FramedBlocks
 | **[Bloodmoon](https://www.curseforge.com/minecraft/mc-mods/bloodmoon)**                                                  | 1.5.3        | ❌       | Enhanced Celestials - Blood, Blue, & Harvest (Super) Moons
 | **[Bone Appetit](https://www.curseforge.com/minecraft/mc-mods/bone-appetit)**                                            | 1.0.0.4      | ❌       |
-| **[Charset Immersion](https://www.curseforge.com/minecraft/mc-mods/charset-immersion)**                                  | 0.5.6.0      | ❌       | Tiny Redstone, Tiny Gates
+| **[Charset Immersion](https://www.curseforge.com/minecraft/mc-mods/charset-immersion)**                                  | 0.5.6.0      | ❌       | Tiny Redstone
 | **[Charset Tweaks](https://www.curseforge.com/minecraft/mc-mods/charset-tweaks)**                                        | 0.5.6.2      | ❌       |
 | **[Chisel](https://www.curseforge.com/minecraft/mc-mods/chisel)**                                                        | 1.0.2.45     | ✔️       |
 | **[Chisels & Bits](https://www.curseforge.com/minecraft/mc-mods/chisels-bits)**                                          | 14.33        | ❌       |
 | **[Clumps](https://www.curseforge.com/minecraft/mc-mods/clumps)**                                                        | 3.1.2        | ✔️       |
-| **[ComplexLogic](https://www.curseforge.com/minecraft/mc-mods/complexlogic)**                                            | 1.4.3        | ❌       |
+| **[ComplexLogic](https://www.curseforge.com/minecraft/mc-mods/complexlogic)**                                            | 1.4.3        | ❌       | Tiny Gates
 | **[Contruct's Armory](https://www.curseforge.com/minecraft/mc-mods/constructs-armory)**                                  | 1.2.5.9      | ❌       |
 | **[CraftTweaker2](https://www.curseforge.com/minecraft/mc-mods/crafttweaker)**                                           | 4.1.20.608   | ✔️       |
 | **[Diet Hoppers](https://www.curseforge.com/minecraft/mc-mods/diet-hoppers)**                                            | 1.1          | ❌       |
