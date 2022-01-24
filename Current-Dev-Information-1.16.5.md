@@ -25,7 +25,7 @@
 | **[BiblioCraft](https://www.curseforge.com/minecraft/mc-mods/bibliocraft)**                                              | 2.4.5        | ❌       |
 | **[Biomes O' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty)**                                     | 7.0.1.2444   | ✔️       | Oh The Biomes Youll Go
 | **[Blockcraftery](https://www.curseforge.com/minecraft/mc-mods/blockcraftery)**                                          | 1.3.1        | ❌       | FramedBlocks
-| **[Bloodmoon](https://www.curseforge.com/minecraft/mc-mods/bloodmoon)**                                                  | 1.5.3        | ❌       |
+| **[Bloodmoon](https://www.curseforge.com/minecraft/mc-mods/bloodmoon)**                                                  | 1.5.3        | ❌       | Enhanced Celestials - Blood, Blue, & Harvest (Super) Moons
 | **[Bone Appetit](https://www.curseforge.com/minecraft/mc-mods/bone-appetit)**                                            | 1.0.0.4      | ❌       |
 | **[Charset Immersion](https://www.curseforge.com/minecraft/mc-mods/charset-immersion)**                                  | 0.5.6.0      | ❌       |
 | **[Charset Tweaks](https://www.curseforge.com/minecraft/mc-mods/charset-tweaks)**                                        | 0.5.6.2      | ❌       |
