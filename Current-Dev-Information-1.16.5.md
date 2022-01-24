@@ -27,7 +27,7 @@
 | **[Blockcraftery](https://www.curseforge.com/minecraft/mc-mods/blockcraftery)**                                          | 1.3.1        | ❌       | FramedBlocks
 | **[Bloodmoon](https://www.curseforge.com/minecraft/mc-mods/bloodmoon)**                                                  | 1.5.3        | ❌       | Enhanced Celestials - Blood, Blue, & Harvest (Super) Moons
 | **[Bone Appetit](https://www.curseforge.com/minecraft/mc-mods/bone-appetit)**                                            | 1.0.0.4      | ❌       |
-| **[Charset Immersion](https://www.curseforge.com/minecraft/mc-mods/charset-immersion)**                                  | 0.5.6.0      | ❌       |
+| **[Charset Immersion](https://www.curseforge.com/minecraft/mc-mods/charset-immersion)**                                  | 0.5.6.0      | ❌       | Tiny Redstone, Tiny Gates
 | **[Charset Tweaks](https://www.curseforge.com/minecraft/mc-mods/charset-tweaks)**                                        | 0.5.6.2      | ❌       |
 | **[Chisel](https://www.curseforge.com/minecraft/mc-mods/chisel)**                                                        | 1.0.2.45     | ✔️       |
 | **[Chisels & Bits](https://www.curseforge.com/minecraft/mc-mods/chisels-bits)**                                          | 14.33        | ❌       |
