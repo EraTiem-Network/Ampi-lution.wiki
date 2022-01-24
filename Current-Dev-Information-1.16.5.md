@@ -82,7 +82,7 @@
 | **[MrCrayfish's Furniture Mod](https://www.curseforge.com/minecraft/mc-mods/mrcrayfish-furniture-mod)**                  | 6.3.1        | ✔️       |
 | **[The One Probe](https://www.curseforge.com/minecraft/mc-mods/the-one-probe)**                                          | 1.4.28       | ✔️       |
 | **[OpenBlocks](https://www.curseforge.com/minecraft/mc-mods/openblocks)**                                                | 1.8.1        | ❌       |
-| **[Pam's HarvestCraft](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft)**                                 | 1.12.2zg     | ❌       |
+| **[Pam's HarvestCraft](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft)**                                 | 1.12.2zg     | ❌       | Pam's HarvestCraft 2
 | **[Phosphor(Forge)](https://www.curseforge.com/minecraft/mc-mods/phosphor-forge)**                                       | 0.2.6        | ❌       |
 | **[Planet Progression](https://www.curseforge.com/minecraft/mc-mods/planet-progression)**                                | 0.4.5        | ❌       |
 | **[Quark](https://www.curseforge.com/minecraft/mc-mods/quark)**                                                          | r1.6-179     | ✔️       |
