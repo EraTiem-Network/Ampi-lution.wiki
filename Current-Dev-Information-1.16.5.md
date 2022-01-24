@@ -5,6 +5,14 @@
 
 ---
 
+### Differences to 1.12.2 
+
+#### Replaced Mods
+
+#### Removed Mods
+
+---
+
 ### Mods [#120]
 
 #### Client & Server [#94]
