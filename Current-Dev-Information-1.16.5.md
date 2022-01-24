@@ -105,7 +105,9 @@
 | **[Wormhole (Portals)](https://www.curseforge.com/minecraft/mc-mods/wormhole-portals)**                                  | 1.0.9a       | ✔️       |
 | **[Xaero's Minimap (Fair-play Edition)](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap-fair-play-edition)** | 20.30.1      | ✔️       |
 
+Angel Ring
 Immersive Portals
+Extreme Reactors
 
 #### Client-Only [#26]
 | Name & Link                                                                                                              | Version      | 1.16.5? | Alternative |
@@ -138,8 +140,8 @@ Immersive Portals
 | **[Tinker's JEI](https://www.curseforge.com/minecraft/mc-mods/tinkers-jei)**                                             | 1.2          | ❌       |
 
 Legendary Tooltips
-Angel Ring
 Just Enough Effect Descriptions (JEED)
+Tinker's Planner
 
 ---
 
