@@ -11,10 +11,10 @@
 | Name & Link                                                                                                              | Version      | 1.16.5? | Alternative |
 | :----------------------------------------------------------------------------------------------------------------------- | :----------- | :-----: | :---------: |
 | **[AE2 Stuff](https://www.curseforge.com/minecraft/mc-mods/ae2-stuff)**                                                  | 0.7.0.4      | ❌       |
-| **[AE2 Wireless Crafting Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-crafting-terminal)**            | 3.12.97      | ❌       |
-| **[AE2 Wireless Fluid Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-fluid-terminal)**                  | 1.0.4        | ❌       |
-| **[AE2 Wireless Interface Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-interface-terminal)**          | 1.0.2        | ❌       |
-| **[AE2 Wireless Pattern Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-pattern-terminal)**              | 1.0.3        | ❌       |
+| **[AE2 Wireless Crafting Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-crafting-terminal)**            | 3.12.97      | ❌       | Applied Energistics 2 Wireless Terminals Forge
+| **[AE2 Wireless Fluid Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-fluid-terminal)**                  | 1.0.4        | ❌       | *Applied Energistics 2 Wireless Terminals Forge*
+| **[AE2 Wireless Interface Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-interface-terminal)**          | 1.0.2        | ❌       | Applied Energistics 2 Wireless Terminals Forge
+| **[AE2 Wireless Pattern Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-pattern-terminal)**              | 1.0.3        | ❌       | Applied Energistics 2 Wireless Terminals Forge
 | **[AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin)**                                                  | 1.0.14       | ✔️       |
 | **[Applied Energistics 2](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2)**                          | rv6-stable-7 | ✔️       |
 | **[Auto Dropper](https://www.curseforge.com/minecraft/mc-mods/auto-dropper)**                                            | 2.0.1        | ✔️       |
