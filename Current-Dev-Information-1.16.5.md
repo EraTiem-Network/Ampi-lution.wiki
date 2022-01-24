@@ -139,6 +139,7 @@ Immersive Portals
 
 Legendary Tooltips
 Angel Ring
+Just Enough Effect Descriptions (JEED)
 
 ---
 
