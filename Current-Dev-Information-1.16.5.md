@@ -33,7 +33,7 @@
 | **[Chisels & Bits](https://www.curseforge.com/minecraft/mc-mods/chisels-bits)**                                          | 14.33        | ✔️       |
 | **[Clumps](https://www.curseforge.com/minecraft/mc-mods/clumps)**                                                        | 3.1.2        | ✔️       |
 | **[ComplexLogic](https://www.curseforge.com/minecraft/mc-mods/complexlogic)**                                            | 1.4.3        | ❌       | Project Red
-| **[Contruct's Armory](https://www.curseforge.com/minecraft/mc-mods/constructs-armory)**                                  | 1.2.5.9      | ❌       |
+| **[Contruct's Armory](https://www.curseforge.com/minecraft/mc-mods/constructs-armory)**                                  | 1.2.5.9      | ❌       | *Update?*
 | **[CraftTweaker2](https://www.curseforge.com/minecraft/mc-mods/crafttweaker)**                                           | 4.1.20.608   | ✔️       |
 | **[Diet Hoppers](https://www.curseforge.com/minecraft/mc-mods/diet-hoppers)**                                            | 1.1          | ❌       |
 | **[Ender IO AE2 Conduits](https://www.curseforge.com/minecraft/mc-mods/ender-io-ae2-conduits)**                          | 5.2.66       | ❌       |
