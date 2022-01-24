@@ -1,14 +1,14 @@
 ### General
-- Minecraft: 1.12.2
-- Forge: v14.23.5.2855
-- RAM: 3 GB tested
+- Minecraft: 1.16.5mi
+- Forge: v36.2.20
+- RAM: ? GB tested
 
 ---
 
 ### Mods [#120]
 
 #### Client & Server [#94]
-| Name & Link                                                                                                              | Version      | EOL 1.12 |
+| Name & Link                                                                                                              | Version      | 1.16.5? |
 | :----------------------------------------------------------------------------------------------------------------------- | :----------- | :------: |
 | **[AE2 Stuff](https://www.curseforge.com/minecraft/mc-mods/ae2-stuff)**                                                  | 0.7.0.4      | ✔️       |
 | **[AE2 Wireless Crafting Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-crafting-terminal)**            | 3.12.97      | ✔️       |
