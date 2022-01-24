@@ -99,7 +99,7 @@
 | **[Thermal Expansion](https://www.curseforge.com/minecraft/mc-mods/thermal-expansion)**                                  | 5.5.7.1      | ✔️       |
 | **[Thermal Foundation](https://www.curseforge.com/minecraft/mc-mods/thermal-foundation)**                                | 2.6.7.1      | ✔️       |
 | **[Tinkers' Construct](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct)**                                 | 2.13.0.183   | ✔️       |
-| **[Tinkers' Tool Leveling](https://www.curseforge.com/minecraft/mc-mods/tinkers-tool-leveling)**                         | 1.1.0        | ❌       |
+| **[Tinkers' Tool Leveling](https://www.curseforge.com/minecraft/mc-mods/tinkers-tool-leveling)**                         | 1.1.0        | ❌       | Craftable Creative Ability
 | **[TOP Addons](https://www.curseforge.com/minecraft/mc-mods/top-addons)**                                                | 1.13.0       | ✔️       |
 | **[VanillaFix](https://www.curseforge.com/minecraft/mc-mods/vanillafix)**                                                | 1.0.10-99    | ❌       |
 | **[Wormhole (Portals)](https://www.curseforge.com/minecraft/mc-mods/wormhole-portals)**                                  | 1.0.9a       | ✔️       |
