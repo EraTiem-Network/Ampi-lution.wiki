@@ -30,7 +30,7 @@
 | **[Charset Immersion](https://www.curseforge.com/minecraft/mc-mods/charset-immersion)**                                  | 0.5.6.0      | ❌       | Tiny Redstone
 | **[Charset Tweaks](https://www.curseforge.com/minecraft/mc-mods/charset-tweaks)**                                        | 0.5.6.2      | ❌       |
 | **[Chisel](https://www.curseforge.com/minecraft/mc-mods/chisel)**                                                        | 1.0.2.45     | ✔️       |
-| **[Chisels & Bits](https://www.curseforge.com/minecraft/mc-mods/chisels-bits)**                                          | 14.33        | ❌       |
+| **[Chisels & Bits](https://www.curseforge.com/minecraft/mc-mods/chisels-bits)**                                          | 14.33        | ✔️       |
 | **[Clumps](https://www.curseforge.com/minecraft/mc-mods/clumps)**                                                        | 3.1.2        | ✔️       |
 | **[ComplexLogic](https://www.curseforge.com/minecraft/mc-mods/complexlogic)**                                            | 1.4.3        | ❌       | Tiny Gates
 | **[Contruct's Armory](https://www.curseforge.com/minecraft/mc-mods/constructs-armory)**                                  | 1.2.5.9      | ❌       |
