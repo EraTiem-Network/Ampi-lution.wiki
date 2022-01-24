@@ -137,6 +137,8 @@ Immersive Portals
 | **[Smooth Scrolling Everywhere (Forge)](https://www.curseforge.com/minecraft/mc-mods/smooth-scrolling-everywhere)**      | 1.1          | ✔️       |
 | **[Tinker's JEI](https://www.curseforge.com/minecraft/mc-mods/tinkers-jei)**                                             | 1.2          | ❌       |
 
+Legendary Tooltips
+
 ---
 
 ### APIs | Cores | Libraries [#35]
