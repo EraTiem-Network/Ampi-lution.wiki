@@ -75,9 +75,9 @@
 | **[Just Enough Pattern Banners](https://www.curseforge.com/minecraft/mc-mods/just-enough-pattern-banners)**              | 1.2.1        | ❌       |
 | **[Metamorph](https://www.curseforge.com/minecraft/mc-mods/metamorph)**                                                  | 1.2.4        | ✔️       |
 | **[ModTweaker](https://www.curseforge.com/minecraft/mc-mods/modtweaker)**                                                | 4.0.18       | ❌       | AppliedEnergisticsTweaker
-| **[More Planets](https://www.curseforge.com/minecraft/mc-mods/galacticraft-add-on-more-planets)**                        | 2.2.0        | ❌       | More Plates Revamped
+| **[More Planets](https://www.curseforge.com/minecraft/mc-mods/galacticraft-add-on-more-planets)**                        | 2.2.0        | ❌       |
 | **[More Planets Extras](https://www.curseforge.com/minecraft/mc-mods/more-planet-extras)**                               | 1.0          | ❌       |
-| **[More Plates](https://www.curseforge.com/minecraft/mc-mods/moreplates)**                                               | 5.5.2        | ❌       |
+| **[More Plates](https://www.curseforge.com/minecraft/mc-mods/moreplates)**                                               | 5.5.2        | ❌       | More Plates Revamped
 | **[Morpheus](https://www.curseforge.com/minecraft/mc-mods/morpheus/)**                                                   | 3.5.106      | ✔️       |
 | **[MrCrayfish's Furniture Mod](https://www.curseforge.com/minecraft/mc-mods/mrcrayfish-furniture-mod)**                  | 6.3.1        | ✔️       |
 | **[The One Probe](https://www.curseforge.com/minecraft/mc-mods/the-one-probe)**                                          | 1.4.28       | ✔️       |
