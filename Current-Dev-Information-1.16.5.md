@@ -138,6 +138,7 @@ Immersive Portals
 | **[Tinker's JEI](https://www.curseforge.com/minecraft/mc-mods/tinkers-jei)**                                             | 1.2          | ❌       |
 
 Legendary Tooltips
+Angel Ring
 
 ---
 
