@@ -42,7 +42,7 @@
 | **[Ender IO Machines](https://www.curseforge.com/minecraft/mc-mods/ender-io-machines)**                                  | 5.2.66       | ❌       |
 | **[Ender IO TiC](https://www.curseforge.com/minecraft/mc-mods/ender-io-tic)**                                            | 5.2.66       | ❌       |
 | **[Ender IO Zoo](https://www.curseforge.com/minecraft/mc-mods/ender-io-zoo)**                                            | 5.2.66       | ❌       |
-| **[Ender Storage 1.8+](https://www.curseforge.com/minecraft/mc-mods/ender-storage-1-8)**                                 | 2.4.6.137    | ✔️       |
+| **[Ender Storage 1.8+](https://www.curseforge.com/minecraft/mc-mods/ender-storage-1-8)**                                 | 2.4.6.137    | ✔️       | Tesseract
 | **[Ender Tweaker](https://www.curseforge.com/minecraft/mc-mods/endertweaker)**                                           | 1.2.1        | ❌       |
 | **[Eternal Singularity](https://www.curseforge.com/minecraft/mc-mods/eternal-singularity)**                              | 1.0.7        | ❌       |
 | **[EqualDragons](https://www.curseforge.com/minecraft/mc-mods/equaldragons)**                                            | 1.1          | ❌       |
@@ -53,7 +53,7 @@
 | **[FastFurnace](https://www.curseforge.com/minecraft/mc-mods/fastfurnace)**                                              | 1.3.1        | ✔️       |
 | **[FastWorkbench](https://www.curseforge.com/minecraft/mc-mods/fastworkbench)**                                          | 1.7.3        | ✔️       |
 | **[Fence Jumper](https://www.curseforge.com/minecraft/mc-mods/fence-jumper)**                                            | 1.0.5        | ❌       |
-| **[Flux Networks](https://www.curseforge.com/minecraft/mc-mods/flux-networks)**                                          | 4.0.15       | ✔️       |
+| **[Flux Networks](https://www.curseforge.com/minecraft/mc-mods/flux-networks)**                                          | 4.0.15       | ✔️       | Tesseract
 | **[FoamFix](https://www.curseforge.com/minecraft/mc-mods/foamfix-optimization-mod)**                                     | 0.10.11      | ❌       |
 | **[Forestry](https://www.curseforge.com/minecraft/mc-mods/forestry)**                                                    | 5.8.2.422    | ✔️       |
 | **[FTB Quests](https://www.curseforge.com/minecraft/mc-mods/ftb-quests)**                                                | 1202.9.0.15  | ✔️       |
