@@ -23,7 +23,7 @@
 | **[Better Foilage](https://www.curseforge.com/minecraft/mc-mods/better-foliage)**                                        | 2.3.1        | ✔️       |
 | **[BetterFps](https://www.curseforge.com/minecraft/mc-mods/betterfps)**                                                  | 1.4.8        | ❌       |
 | **[BiblioCraft](https://www.curseforge.com/minecraft/mc-mods/bibliocraft)**                                              | 2.4.5        | ❌       |
-| **[Biomes O' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty)**                                     | 7.0.1.2444   | ✔️       |
+| **[Biomes O' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty)**                                     | 7.0.1.2444   | ✔️       | Oh The Biomes Youll Go
 | **[Blockcraftery](https://www.curseforge.com/minecraft/mc-mods/blockcraftery)**                                          | 1.3.1        | ❌       |
 | **[Bloodmoon](https://www.curseforge.com/minecraft/mc-mods/bloodmoon)**                                                  | 1.5.3        | ❌       |
 | **[Bone Appetit](https://www.curseforge.com/minecraft/mc-mods/bone-appetit)**                                            | 1.0.0.4      | ❌       |
