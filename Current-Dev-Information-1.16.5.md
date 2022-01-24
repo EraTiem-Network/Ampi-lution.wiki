@@ -9,7 +9,7 @@
 
 #### Client & Server [#94]
 | Name & Link                                                                                                              | Version      | 1.16.5? |
-| :----------------------------------------------------------------------------------------------------------------------- | :----------- | :———-: |
+| :----------------------------------------------------------------------------------------------------------------------- | :----------- | :-----: |
 | **[AE2 Stuff](https://www.curseforge.com/minecraft/mc-mods/ae2-stuff)**                                                  | 0.7.0.4      | ❌       |
 | **[AE2 Wireless Crafting Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-crafting-terminal)**            | 3.12.97      | ❌       |
 | **[AE2 Wireless Fluid Terminal](https://www.curseforge.com/minecraft/mc-mods/wireless-fluid-terminal)**                  | 1.0.4        | ❌       |
@@ -109,7 +109,7 @@ Immersive Portals
 
 #### Client-Only [#26]
 | Name & Link                                                                                                              | Version      | 1.16.5? |
-| :----------------------------------------------------------------------------------------------------------------------- | :----------- | :------: |
+| :----------------------------------------------------------------------------------------------------------------------- | :----------- | :-----: |
 | **[Better Advancements](https://www.curseforge.com/minecraft/mc-mods/better-advancements)**                              | 0.1.0.77     | ❌       |
 | **[Better Animations Collection 2](https://www.curseforge.com/minecraft/mc-mods/better-animations-collection-2)**        | 1.0.2        | ✔️       |
 | **[Block Drops](https://www.curseforge.com/minecraft/mc-mods/block-drops-jei-addon)**                                    | 1.4.0        | ❌       |
@@ -143,7 +143,7 @@ Immersive Portals
 
 #### Client & Server [#34]
 | Name & Link                                                                                    | Required by                                                                                                                     | Version    | 1.16.5? |
-| :--------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------ | :--------- | :——---: |
+| :--------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------ | :--------- | :-----: |
 
 #### Client-Only [#01]
 | Name & Link                                                                                    | Required by                                                                                                                     | Version    | 1.16.5? |
