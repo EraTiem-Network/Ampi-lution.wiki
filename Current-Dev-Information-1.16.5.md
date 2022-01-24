@@ -88,7 +88,7 @@
 | **[Quark](https://www.curseforge.com/minecraft/mc-mods/quark)**                                                          | r1.6-179     | ✔️       |
 | **[Quark Oddities](https://www.curseforge.com/minecraft/mc-mods/quark-oddities)**                                        | 1.12.2       | ✔️       |
 | **[RandomPatches](https://www.curseforge.com/minecraft/mc-mods/randompatches)**                                          | 1.22.1.10    | ✔️       |
-| **[RFTools](https://www.curseforge.com/minecraft/mc-mods/rftools)**                                                      | 7.73         | ❌       |
+| **[RFTools](https://www.curseforge.com/minecraft/mc-mods/rftools)**                                                      | 7.73         | ❌       | RFToolsBase + Add-Ons
 | **[SimpleLogic Gates](https://www.curseforge.com/minecraft/mc-mods/simplelogic-gates)**                                  | 0.5.6.1      | ❌       |
 | **[SimpleLogic Wires](https://www.curseforge.com/minecraft/mc-mods/simplelogic-wires)**                                  | 0.5.6.3      | ❌       |
 | **[Simply Jetpacks 2](https://www.curseforge.com/minecraft/mc-mods/simply-jetpacks-2)**                                  | 2.2.14.67    | ✔️       |
