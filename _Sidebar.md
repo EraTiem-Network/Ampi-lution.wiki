@@ -2,6 +2,7 @@
 ---
 ### 1.16.5
 * [Dev Information](1.16.5-|-Dev-Information)
+* [Differences to 1.12.2](1.16.5-|-Differences-to-1.12.2)
 ---
 ### 1.12.2
 * **[Mod Wikis](1.12.2-|-Mod-Wikis)**
